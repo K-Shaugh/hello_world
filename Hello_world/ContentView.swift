@@ -11,7 +11,7 @@ struct ContentView: View {
     var body: some View {
         VStack {
             Image(systemName: "globe")
-                .imageScale(.large)
+                .font(.system(size: 100))
                 .foregroundStyle(.tint)
             Text("Hello, world!")
         }
